@@ -1,5 +1,5 @@
 <img width="1916" height="966" alt="Screenshot 2026-04-25 183852" src="https://github.com/user-attachments/assets/de99b7cf-f281-42cf-a454-a640ccd22820" />
-Nox Roastery — Sistem Manajemen Toko Biji Kopi
-Nox Roastery adalah aplikasi web yang dirancang untuk membantu pengelolaan toko biji kopi Nusantara. Aplikasi ini memudahkan admin toko dalam memantau dan mengelola produk biji kopi dari berbagai daerah di Indonesia seperti Aceh, Bali, Toraja, Lampung, dan lainnya.
+Toko Kopi Nusantara — Sistem Manajemen Toko Biji Kopi
+Toko Kopi Nusantara adalah aplikasi web yang dirancang untuk membantu pengelolaan toko biji kopi Nusantara. Aplikasi ini memudahkan admin toko dalam memantau dan mengelola produk biji kopi dari berbagai daerah di Indonesia seperti Aceh, Bali, Toraja, Lampung, dan lainnya.
 Aplikasi ini dilengkapi dengan halaman login yang memiliki validasi username dan password, dashboard yang menampilkan statistik toko seperti total produk, jumlah kategori, dan produk terjual, serta halaman pengelolaan produk yang menampilkan daftar lengkap biji kopi beserta informasi jenis, asal daerah, proses pengolahan, harga, stok, dan status ketersediaan. Selain itu tersedia juga halaman profil untuk melihat informasi akun pengguna yang sedang login.
 Seluruh tampilan dibuat responsif dan bersih menggunakan Bootstrap 5, dengan alur data yang mengikuti pola MVC sehingga setiap halaman diatur melalui controller dan dirender menggunakan sistem templating Blade.
